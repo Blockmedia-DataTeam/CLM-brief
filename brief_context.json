@@ -1,86 +1,86 @@
 {
-  "as_of_date": "2026-12-02",
-  "updated_date": "2026-12-04",
-  "publish_str": "2026-12-04 (금) 05:15 KST",
+  "as_of_date": "2026-12-04",
+  "updated_date": "2026-12-05",
+  "publish_str": "2026-12-05 (토) 10:58 KST",
   "summary": {
-    "market": "코생지 TOP 10의 24시간 평균 변동은 +1.65%로, 비트코인 대비 +1.52%p 높았다.",
-    "pattern": "TOP 10 중 3개 종목이 과매도 구간(RSI 35 이하)에 분포하며, 소셜 관심도가 우세한 종목이 다수다.",
-    "focus": "코생지가 높으면서 과매도 구간에 함께 해당하는 종목은 ETH, WLFI이다."
+    "market": "코생지 TOP 10의 24시간 평균 변동은 -0.47%로, 비트코인 대비 +9.73%p 높았다.",
+    "pattern": "TOP 10 중 4개 종목이 과매도 구간(RSI 35 이하)에 분포하며, 소셜 관심도가 우세한 종목이 다수다.",
+    "focus": "코생지가 높으면서 과매도 구간에 함께 해당하는 종목은 ETH이다."
   },
   "dashboard": {
-    "top10_avg": 1.65,
-    "median": 0.19,
-    "ex_top1_avg": 1.52,
+    "top10_avg": -0.47,
+    "median": -2.12,
+    "ex_top1_avg": -2.57,
     "best": {
-      "symbol": "TRUMP",
-      "pct": 10.42
+      "symbol": "ALGO",
+      "pct": 18.44
     },
     "worst": {
-      "symbol": "PEPE",
-      "pct": -3.84
+      "symbol": "WLFI",
+      "pct": -10.05
     },
-    "btc": 0.14,
-    "alpha": 1.52
+    "btc": -10.2,
+    "alpha": 9.73
   },
   "majors": [
     {
       "rank": 2,
       "symbol": "ETH",
       "logo_url": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628",
-      "clm": 1.8887,
-      "h24": -0.11,
-      "rsi": 31.1,
+      "clm": 1.8544,
+      "h24": -1.88,
+      "rsi": 32.6,
       "driver": "SOCIAL",
       "driver_kr": "소셜",
       "comment": "소셜 관심도가 높으나 가격은 과매도 구간"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "symbol": "SOL",
       "logo_url": "https://coin-images.coingecko.com/coins/images/4128/large/solana.png?1718769756",
-      "clm": 1.6197,
-      "h24": -0.09,
-      "rsi": 42.1,
+      "clm": 1.6523,
+      "h24": -2.36,
+      "rsi": 38.6,
       "driver": "SOCIAL",
       "driver_kr": "소셜",
       "comment": "소셜 관심도가 높음"
     },
     {
-      "rank": 10,
+      "rank": 6,
       "symbol": "XRP",
       "logo_url": "https://coin-images.coingecko.com/coins/images/44/large/xrp-symbol-white-128.png?1696501442",
-      "clm": 0.9138,
-      "h24": 0.46,
-      "rsi": 39.1,
+      "clm": 1.2128,
+      "h24": -8.16,
+      "rsi": 27.2,
       "driver": "SOCIAL",
       "driver_kr": "소셜",
-      "comment": "소셜 관심도가 높음"
+      "comment": "소셜 관심도가 높으나 가격은 과매도 구간"
     }
   ],
   "top10": [
     {
       "rank": 1,
-      "symbol": "PUMP",
-      "logo_url": "https://coin-images.coingecko.com/coins/images/67164/large/pump.jpg?1751949376",
-      "clm": 2.4146,
-      "h24": 2.87,
-      "rsi": 52.2,
-      "driver": "MOMENTUM",
-      "driver_kr": "모멘텀",
-      "comment": "가격 모멘텀이 유지되는 상태",
+      "symbol": "ALGO",
+      "logo_url": "https://coin-images.coingecko.com/coins/images/4380/large/download.png?1696504978",
+      "clm": 1.8698,
+      "h24": 18.44,
+      "rsi": 71.8,
+      "driver": "SOCIAL",
+      "driver_kr": "소셜",
+      "comment": "소셜 관심도가 높으며 가격은 과열 구간",
       "contrib": {
         "onchain": 0,
-        "social": 0,
-        "momentum": 100
+        "social": 56,
+        "momentum": 44
       }
     },
     {
       "rank": 2,
       "symbol": "ETH",
       "logo_url": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628",
-      "clm": 1.8887,
-      "h24": -0.11,
-      "rsi": 31.1,
+      "clm": 1.8544,
+      "h24": -1.88,
+      "rsi": 32.6,
       "driver": "SOCIAL",
       "driver_kr": "소셜",
       "comment": "소셜 관심도가 높으나 가격은 과매도 구간",
@@ -92,43 +92,27 @@
     },
     {
       "rank": 3,
-      "symbol": "XPL",
-      "logo_url": "https://coin-images.coingecko.com/coins/images/66489/large/Plasma-symbol-green-1.png?1755142558",
-      "clm": 1.6399,
-      "h24": 3.01,
-      "rsi": 53.3,
+      "symbol": "SOL",
+      "logo_url": "https://coin-images.coingecko.com/coins/images/4128/large/solana.png?1718769756",
+      "clm": 1.6523,
+      "h24": -2.36,
+      "rsi": 38.6,
       "driver": "SOCIAL",
       "driver_kr": "소셜",
       "comment": "소셜 관심도가 높음",
       "contrib": {
-        "onchain": 0,
-        "social": 85,
-        "momentum": 15
+        "onchain": 45,
+        "social": 54,
+        "momentum": 1
       }
     },
     {
       "rank": 4,
-      "symbol": "SOL",
-      "logo_url": "https://coin-images.coingecko.com/coins/images/4128/large/solana.png?1718769756",
-      "clm": 1.6197,
-      "h24": -0.09,
-      "rsi": 42.1,
-      "driver": "SOCIAL",
-      "driver_kr": "소셜",
-      "comment": "소셜 관심도가 높음",
-      "contrib": {
-        "onchain": 44,
-        "social": 56,
-        "momentum": 0
-      }
-    },
-    {
-      "rank": 5,
       "symbol": "ETC",
       "logo_url": "https://coin-images.coingecko.com/coins/images/453/large/ethereum-classic-logo.png?1696501717",
-      "clm": 1.4676,
-      "h24": -1.0,
-      "rsi": 40.1,
+      "clm": 1.5019,
+      "h24": -3.2,
+      "rsi": 36.5,
       "driver": "SOCIAL",
       "driver_kr": "소셜",
       "comment": "소셜 관심도가 높음",
@@ -139,44 +123,92 @@
       }
     },
     {
-      "rank": 6,
+      "rank": 5,
       "symbol": "TRUMP",
       "logo_url": "https://coin-images.coingecko.com/coins/images/53746/large/trump.png?1737171561",
-      "clm": 1.3807,
-      "h24": 10.42,
-      "rsi": 36.6,
+      "clm": 1.2877,
+      "h24": 5.66,
+      "rsi": 39.5,
       "driver": "SOCIAL",
       "driver_kr": "소셜",
       "comment": "소셜 관심도가 높음",
       "contrib": {
-        "onchain": 8,
-        "social": 85,
-        "momentum": 7
+        "onchain": 0,
+        "social": 87,
+        "momentum": 13
       }
     },
     {
-      "rank": 7,
-      "symbol": "WLFI",
-      "logo_url": "https://coin-images.coingecko.com/coins/images/50767/large/wlfi.png?1756438915",
-      "clm": 1.3337,
-      "h24": 8.44,
-      "rsi": 10.8,
+      "rank": 6,
+      "symbol": "XRP",
+      "logo_url": "https://coin-images.coingecko.com/coins/images/44/large/xrp-symbol-white-128.png?1696501442",
+      "clm": 1.2128,
+      "h24": -8.16,
+      "rsi": 27.2,
       "driver": "SOCIAL",
       "driver_kr": "소셜",
       "comment": "소셜 관심도가 높으나 가격은 과매도 구간",
       "contrib": {
-        "onchain": 9,
-        "social": 73,
-        "momentum": 18
+        "onchain": 30,
+        "social": 70,
+        "momentum": 0
+      }
+    },
+    {
+      "rank": 7,
+      "symbol": "XPL",
+      "logo_url": "https://coin-images.coingecko.com/coins/images/66489/large/Plasma-symbol-green-1.png?1755142558",
+      "clm": 1.0996,
+      "h24": 0.64,
+      "rsi": 45.8,
+      "driver": "SOCIAL",
+      "driver_kr": "소셜",
+      "comment": "소셜 관심도가 높음",
+      "contrib": {
+        "onchain": 0,
+        "social": 97,
+        "momentum": 3
       }
     },
     {
       "rank": 8,
+      "symbol": "WLFI",
+      "logo_url": "https://coin-images.coingecko.com/coins/images/50767/large/wlfi.png?1756438915",
+      "clm": 1.0627,
+      "h24": -10.05,
+      "rsi": 8.6,
+      "driver": "SOCIAL",
+      "driver_kr": "소셜",
+      "comment": "소셜 관심도가 높으나 가격은 과매도 구간",
+      "contrib": {
+        "onchain": 32,
+        "social": 67,
+        "momentum": 1
+      }
+    },
+    {
+      "rank": 9,
+      "symbol": "BCH",
+      "logo_url": "https://coin-images.coingecko.com/coins/images/780/large/bitcoin-cash-circle.png?1696501932",
+      "clm": 0.9861,
+      "h24": -2.71,
+      "rsi": 51.6,
+      "driver": "SOCIAL",
+      "driver_kr": "소셜",
+      "comment": "소셜 관심도가 높음",
+      "contrib": {
+        "onchain": 20,
+        "social": 80,
+        "momentum": 0
+      }
+    },
+    {
+      "rank": 10,
       "symbol": "PEPE",
       "logo_url": "https://coin-images.coingecko.com/coins/images/29850/large/pepe-token.jpeg?1696528776",
-      "clm": 1.2207,
-      "h24": -3.84,
-      "rsi": 33.7,
+      "clm": 0.9298,
+      "h24": -1.06,
+      "rsi": 32.9,
       "driver": "ONCHAIN",
       "driver_kr": "온체인",
       "comment": "온체인 활동이 활발하나 가격은 과매도 구간",
@@ -185,130 +217,98 @@
         "social": 0,
         "momentum": 18
       }
-    },
-    {
-      "rank": 9,
-      "symbol": "JUP",
-      "logo_url": "https://coin-images.coingecko.com/coins/images/34188/large/jup.png?1704266489",
-      "clm": 1.1057,
-      "h24": -3.64,
-      "rsi": 41.5,
-      "driver": "SOCIAL",
-      "driver_kr": "소셜",
-      "comment": "소셜 관심도가 높음",
-      "contrib": {
-        "onchain": 14,
-        "social": 75,
-        "momentum": 11
-      }
-    },
-    {
-      "rank": 10,
-      "symbol": "XRP",
-      "logo_url": "https://coin-images.coingecko.com/coins/images/44/large/xrp-symbol-white-128.png?1696501442",
-      "clm": 0.9138,
-      "h24": 0.46,
-      "rsi": 39.1,
-      "driver": "SOCIAL",
-      "driver_kr": "소셜",
-      "comment": "소셜 관심도가 높음",
-      "contrib": {
-        "onchain": 37,
-        "social": 63,
-        "momentum": 0
-      }
     }
   ],
   "matrix": [
     {
       "rank": 1,
-      "symbol": "PUMP",
-      "x": 52.2,
-      "y": 2.4146,
-      "h24": 2.87,
-      "quadrant": "관심",
-      "label": "1위 PUMP +2.9%"
+      "symbol": "ALGO",
+      "x": 71.8,
+      "y": 1.8698,
+      "h24": 18.44,
+      "quadrant": "강세 관찰",
+      "label": "1위 ALGO +18.4%"
     },
     {
       "rank": 2,
       "symbol": "ETH",
-      "x": 31.1,
-      "y": 1.8887,
-      "h24": -0.11,
+      "x": 32.6,
+      "y": 1.8544,
+      "h24": -1.88,
       "quadrant": "관심",
-      "label": "2위 ETH -0.1%"
+      "label": "2위 ETH -1.9%"
     },
     {
       "rank": 3,
-      "symbol": "XPL",
-      "x": 53.3,
-      "y": 1.6399,
-      "h24": 3.01,
+      "symbol": "SOL",
+      "x": 38.6,
+      "y": 1.6523,
+      "h24": -2.36,
       "quadrant": "관심",
-      "label": "3위 XPL +3.0%"
+      "label": "3위 SOL -2.4%"
     },
     {
       "rank": 4,
-      "symbol": "SOL",
-      "x": 42.1,
-      "y": 1.6197,
-      "h24": -0.09,
+      "symbol": "ETC",
+      "x": 36.5,
+      "y": 1.5019,
+      "h24": -3.2,
       "quadrant": "관심",
-      "label": "4위 SOL -0.1%"
+      "label": "4위 ETC -3.2%"
     },
     {
       "rank": 5,
-      "symbol": "ETC",
-      "x": 40.1,
-      "y": 1.4676,
-      "h24": -1.0,
+      "symbol": "TRUMP",
+      "x": 39.5,
+      "y": 1.2877,
+      "h24": 5.66,
       "quadrant": "관망",
-      "label": "5위 ETC -1.0%"
+      "label": "5위 TRUMP +5.7%"
     },
     {
       "rank": 6,
-      "symbol": "TRUMP",
-      "x": 36.6,
-      "y": 1.3807,
-      "h24": 10.42,
+      "symbol": "XRP",
+      "x": 27.2,
+      "y": 1.2128,
+      "h24": -8.16,
       "quadrant": "관망",
-      "label": "6위 TRUMP +10.4%"
+      "label": "6위 XRP -8.2%"
     },
     {
       "rank": 7,
-      "symbol": "WLFI",
-      "x": 10.8,
-      "y": 1.3337,
-      "h24": 8.44,
+      "symbol": "XPL",
+      "x": 45.8,
+      "y": 1.0996,
+      "h24": 0.64,
       "quadrant": "관망",
-      "label": "7위 WLFI +8.4%"
+      "label": "7위 XPL +0.6%"
     },
     {
       "rank": 8,
-      "symbol": "PEPE",
-      "x": 33.7,
-      "y": 1.2207,
-      "h24": -3.84,
+      "symbol": "WLFI",
+      "x": 8.6,
+      "y": 1.0627,
+      "h24": -10.05,
       "quadrant": "관망",
-      "label": "8위 PEPE -3.8%"
+      "label": "8위 WLFI -10.1%"
     },
     {
       "rank": 9,
-      "symbol": "JUP",
-      "x": 41.5,
-      "y": 1.1057,
-      "h24": -3.64,
+      "symbol": "BCH",
+      "x": 51.6,
+      "y": 0.9861,
+      "h24": -2.71,
       "quadrant": "관망",
-      "label": "9위 JUP -3.6%"
+      "label": "9위 BCH -2.7%"
     },
     {
       "rank": 10,
-      "symbol": "XRP",
-      "x": 39.1,
-      "y": 0.9138,
-      "h24": 0.46,
+      "symbol": "PEPE",
+      "x": 32.9,
+      "y": 0.9298,
+      "h24": -1.06,
       "quadrant": "관망",
-      "label": "10위 XRP +0.5%"
+      "label": "10위 PEPE -1.1%"
     }
   ],
   "matrix_axis": {
@@ -318,18 +318,13 @@
     ],
     "y": [
       0.5,
-      2.5
+      2.0
     ]
   },
   "timeseries": {
-    "as_of": "2026-12-02",
+    "as_of": "2026-12-04",
     "unit": "cohort_strength = Top10 평균 CLM (코호트 강도) / alpha = Top10 24h 평균 − BTC 24h (contemporaneous 동시점 상대강도, 포워드 수익 아님)",
     "series": [
-      {
-        "date": "2025-12-04",
-        "cohort_strength": 1.3084,
-        "alpha": 0.015
-      },
       {
         "date": "2025-12-05",
         "cohort_strength": 1.3463,
@@ -362,7 +357,7 @@
       },
       {
         "date": "2025-12-11",
-        "cohort_strength": 1.3866,
+        "cohort_strength": 1.4261,
         "alpha": -0.0184
       },
       {
@@ -2144,6 +2139,16 @@
         "date": "2026-12-02",
         "cohort_strength": 1.4985,
         "alpha": 0.0152
+      },
+      {
+        "date": "2026-12-03",
+        "cohort_strength": 1.4232,
+        "alpha": -0.016
+      },
+      {
+        "date": "2026-12-04",
+        "cohort_strength": 1.3457,
+        "alpha": 0.0973
       }
     ],
     "disclosure": "위 그래프는 현재 코생지 v4.1 모델을 과거에 소급 적용해 계산한 결과입니다."
