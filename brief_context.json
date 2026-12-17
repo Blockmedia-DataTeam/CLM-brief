@@ -1,7 +1,7 @@
 {
   "as_of_date": "2026-12-15",
-  "updated_date": "2026-12-16",
-  "publish_str": "2026-12-16 (수) 17:58 KST",
+  "updated_date": "2026-12-17",
+  "publish_str": "2026-12-17 (목) 09:59 KST",
   "summary": {
     "market": "코생지 TOP 10의 24시간 평균 변동은 -3.77%로, 비트코인 대비 +0.15%p 높았다.",
     "pattern": "TOP 10 중 7개 종목이 과매도 구간(RSI 35 이하)에 분포하며, 소셜 관심도가 우세한 종목이 다수다.",
@@ -27,7 +27,7 @@
       "rank": 2,
       "symbol": "ETH",
       "logo_url": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628",
-      "clm": 1.8056,
+      "clm": 1.8057,
       "h24": -5.82,
       "rsi": 30.4,
       "driver": "SOCIAL",
@@ -38,7 +38,7 @@
       "rank": 4,
       "symbol": "SOL",
       "logo_url": "https://coin-images.coingecko.com/coins/images/4128/large/solana.png?1718769756",
-      "clm": 1.5626,
+      "clm": 1.564,
       "h24": -2.75,
       "rsi": 24.7,
       "driver": "SOCIAL",
@@ -49,7 +49,7 @@
       "rank": 8,
       "symbol": "XRP",
       "logo_url": "https://coin-images.coingecko.com/coins/images/44/large/xrp-symbol-white-128.png?1696501442",
-      "clm": 0.9872,
+      "clm": 0.9907,
       "h24": -5.08,
       "rsi": 24.7,
       "driver": "SOCIAL",
@@ -62,7 +62,7 @@
       "rank": 1,
       "symbol": "DOT",
       "logo_url": "https://coin-images.coingecko.com/coins/images/12171/large/polkadot.jpg?1766533446",
-      "clm": 2.1167,
+      "clm": 2.1168,
       "h24": -2.79,
       "rsi": 26.6,
       "driver": "SOCIAL",
@@ -78,7 +78,7 @@
       "rank": 2,
       "symbol": "ETH",
       "logo_url": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628",
-      "clm": 1.8056,
+      "clm": 1.8057,
       "h24": -5.82,
       "rsi": 30.4,
       "driver": "SOCIAL",
@@ -94,7 +94,7 @@
       "rank": 3,
       "symbol": "XPL",
       "logo_url": "https://coin-images.coingecko.com/coins/images/66489/large/Plasma-symbol-green-1.png?1755142558",
-      "clm": 1.7877,
+      "clm": 1.786,
       "h24": -6.37,
       "rsi": 20.2,
       "driver": "SOCIAL",
@@ -102,15 +102,15 @@
       "comment": "소셜 관심도가 높으나 가격은 과매도 구간",
       "contrib": {
         "onchain": 0,
-        "social": 63,
-        "momentum": 37
+        "social": 62,
+        "momentum": 38
       }
     },
     {
       "rank": 4,
       "symbol": "SOL",
       "logo_url": "https://coin-images.coingecko.com/coins/images/4128/large/solana.png?1718769756",
-      "clm": 1.5626,
+      "clm": 1.564,
       "h24": -2.75,
       "rsi": 24.7,
       "driver": "SOCIAL",
@@ -126,7 +126,7 @@
       "rank": 5,
       "symbol": "CC",
       "logo_url": "https://coin-images.coingecko.com/coins/images/70468/large/Canton-Ticker_%281%29.png?1762826299",
-      "clm": 1.4437,
+      "clm": 1.4422,
       "h24": -0.12,
       "rsi": 41.9,
       "driver": "SOCIAL",
@@ -142,7 +142,7 @@
       "rank": 6,
       "symbol": "ETC",
       "logo_url": "https://coin-images.coingecko.com/coins/images/453/large/ethereum-classic-logo.png?1696501717",
-      "clm": 1.2507,
+      "clm": 1.249,
       "h24": -7.33,
       "rsi": 29.5,
       "driver": "SOCIAL",
@@ -158,7 +158,7 @@
       "rank": 7,
       "symbol": "TRUMP",
       "logo_url": "https://coin-images.coingecko.com/coins/images/53746/large/trump.png?1737171561",
-      "clm": 1.187,
+      "clm": 1.1839,
       "h24": -0.42,
       "rsi": 48.2,
       "driver": "SOCIAL",
@@ -174,7 +174,7 @@
       "rank": 8,
       "symbol": "XRP",
       "logo_url": "https://coin-images.coingecko.com/coins/images/44/large/xrp-symbol-white-128.png?1696501442",
-      "clm": 0.9872,
+      "clm": 0.9907,
       "h24": -5.08,
       "rsi": 24.7,
       "driver": "SOCIAL",
@@ -190,15 +190,15 @@
       "rank": 9,
       "symbol": "DOGE",
       "logo_url": "https://coin-images.coingecko.com/coins/images/5/large/dogecoin.png?1696501409",
-      "clm": 0.9282,
+      "clm": 0.9328,
       "h24": -4.37,
       "rsi": 24.1,
       "driver": "SOCIAL",
       "driver_kr": "소셜",
       "comment": "소셜 관심도가 높으나 가격은 과매도 구간",
       "contrib": {
-        "onchain": 42,
-        "social": 58,
+        "onchain": 41,
+        "social": 59,
         "momentum": 0
       }
     },
@@ -206,7 +206,7 @@
       "rank": 10,
       "symbol": "BCH",
       "logo_url": "https://coin-images.coingecko.com/coins/images/780/large/bitcoin-cash-circle.png?1696501932",
-      "clm": 0.8756,
+      "clm": 0.8743,
       "h24": -2.7,
       "rsi": 35.5,
       "driver": "SOCIAL",
@@ -224,7 +224,7 @@
       "rank": 1,
       "symbol": "DOT",
       "x": 26.6,
-      "y": 2.1167,
+      "y": 2.1168,
       "h24": -2.79,
       "quadrant": "관심",
       "label": "1위 DOT -2.8%"
@@ -233,7 +233,7 @@
       "rank": 2,
       "symbol": "ETH",
       "x": 30.4,
-      "y": 1.8056,
+      "y": 1.8057,
       "h24": -5.82,
       "quadrant": "관심",
       "label": "2위 ETH -5.8%"
@@ -242,7 +242,7 @@
       "rank": 3,
       "symbol": "XPL",
       "x": 20.2,
-      "y": 1.7877,
+      "y": 1.786,
       "h24": -6.37,
       "quadrant": "관심",
       "label": "3위 XPL -6.4%"
@@ -251,7 +251,7 @@
       "rank": 4,
       "symbol": "SOL",
       "x": 24.7,
-      "y": 1.5626,
+      "y": 1.564,
       "h24": -2.75,
       "quadrant": "관심",
       "label": "4위 SOL -2.7%"
@@ -260,7 +260,7 @@
       "rank": 5,
       "symbol": "CC",
       "x": 41.9,
-      "y": 1.4437,
+      "y": 1.4422,
       "h24": -0.12,
       "quadrant": "관망",
       "label": "5위 CC -0.1%"
@@ -269,7 +269,7 @@
       "rank": 6,
       "symbol": "ETC",
       "x": 29.5,
-      "y": 1.2507,
+      "y": 1.249,
       "h24": -7.33,
       "quadrant": "관망",
       "label": "6위 ETC -7.3%"
@@ -278,7 +278,7 @@
       "rank": 7,
       "symbol": "TRUMP",
       "x": 48.2,
-      "y": 1.187,
+      "y": 1.1839,
       "h24": -0.42,
       "quadrant": "관망",
       "label": "7위 TRUMP -0.4%"
@@ -287,7 +287,7 @@
       "rank": 8,
       "symbol": "XRP",
       "x": 24.7,
-      "y": 0.9872,
+      "y": 0.9907,
       "h24": -5.08,
       "quadrant": "관망",
       "label": "8위 XRP -5.1%"
@@ -296,7 +296,7 @@
       "rank": 9,
       "symbol": "DOGE",
       "x": 24.1,
-      "y": 0.9282,
+      "y": 0.9328,
       "h24": -4.37,
       "quadrant": "관망",
       "label": "9위 DOGE -4.4%"
@@ -305,7 +305,7 @@
       "rank": 10,
       "symbol": "BCH",
       "x": 35.5,
-      "y": 0.8756,
+      "y": 0.8743,
       "h24": -2.7,
       "quadrant": "관망",
       "label": "10위 BCH -2.7%"
@@ -326,48 +326,43 @@
     "unit": "cohort_strength = Top10 평균 CLM (코호트 강도) / alpha = Top10 24h 평균 − BTC 24h (contemporaneous 동시점 상대강도, 포워드 수익 아님)",
     "series": [
       {
-        "date": "2025-12-16",
-        "cohort_strength": 1.4231,
-        "alpha": -0.004
-      },
-      {
         "date": "2025-12-17",
-        "cohort_strength": 1.3687,
+        "cohort_strength": 1.3685,
         "alpha": -0.012
       },
       {
         "date": "2025-12-18",
-        "cohort_strength": 1.4615,
+        "cohort_strength": 1.4609,
         "alpha": -0.032
       },
       {
         "date": "2025-12-19",
-        "cohort_strength": 1.4408,
+        "cohort_strength": 1.4396,
         "alpha": -0.0158
       },
       {
         "date": "2025-12-20",
-        "cohort_strength": 1.4342,
+        "cohort_strength": 1.4315,
         "alpha": 0.0441
       },
       {
         "date": "2025-12-21",
-        "cohort_strength": 1.4226,
+        "cohort_strength": 1.4229,
         "alpha": -0.0022
       },
       {
         "date": "2025-12-22",
-        "cohort_strength": 1.4018,
+        "cohort_strength": 1.4001,
         "alpha": -0.0208
       },
       {
         "date": "2025-12-23",
-        "cohort_strength": 1.3908,
-        "alpha": -0.0188
+        "cohort_strength": 1.4627,
+        "alpha": -0.0085
       },
       {
         "date": "2025-12-24",
-        "cohort_strength": 1.4283,
+        "cohort_strength": 1.4252,
         "alpha": -0.0066
       },
       {
@@ -377,112 +372,112 @@
       },
       {
         "date": "2025-12-26",
-        "cohort_strength": 1.4069,
+        "cohort_strength": 1.4041,
         "alpha": -0.0059
       },
       {
         "date": "2025-12-27",
-        "cohort_strength": 1.4195,
+        "cohort_strength": 1.4194,
         "alpha": 0.0085
       },
       {
         "date": "2025-12-28",
-        "cohort_strength": 1.5757,
+        "cohort_strength": 1.5749,
         "alpha": 0.0456
       },
       {
         "date": "2025-12-29",
-        "cohort_strength": 1.5875,
+        "cohort_strength": 1.5871,
         "alpha": 0.0138
       },
       {
         "date": "2025-12-30",
-        "cohort_strength": 1.6113,
+        "cohort_strength": 1.6106,
         "alpha": -0.0111
       },
       {
         "date": "2025-12-31",
-        "cohort_strength": 1.5836,
+        "cohort_strength": 1.5826,
         "alpha": 0.0107
       },
       {
         "date": "2026-01-01",
-        "cohort_strength": 1.6809,
+        "cohort_strength": 1.6808,
         "alpha": 0.0023
       },
       {
         "date": "2026-01-02",
-        "cohort_strength": 1.7069,
+        "cohort_strength": 1.7071,
         "alpha": 0.0599
       },
       {
         "date": "2026-01-03",
-        "cohort_strength": 1.6964,
+        "cohort_strength": 1.6965,
         "alpha": 0.0743
       },
       {
         "date": "2026-01-04",
-        "cohort_strength": 1.6277,
+        "cohort_strength": 1.6275,
         "alpha": -0.0015
       },
       {
         "date": "2026-01-05",
-        "cohort_strength": 1.5181,
+        "cohort_strength": 1.5184,
         "alpha": 0.0271
       },
       {
         "date": "2026-01-06",
-        "cohort_strength": 1.4827,
+        "cohort_strength": 1.4826,
         "alpha": 0.0024
       },
       {
         "date": "2026-01-07",
-        "cohort_strength": 1.5067,
+        "cohort_strength": 1.5066,
         "alpha": -0.0024
       },
       {
         "date": "2026-01-08",
-        "cohort_strength": 1.4064,
+        "cohort_strength": 1.4057,
         "alpha": -0.0025
       },
       {
         "date": "2026-01-09",
-        "cohort_strength": 1.4058,
+        "cohort_strength": 1.4054,
         "alpha": -0.0146
       },
       {
         "date": "2026-01-10",
-        "cohort_strength": 1.4146,
-        "alpha": 0.0218
+        "cohort_strength": 1.3949,
+        "alpha": 0.0136
       },
       {
         "date": "2026-01-11",
-        "cohort_strength": 1.3708,
+        "cohort_strength": 1.3614,
         "alpha": 0.0061
       },
       {
         "date": "2026-01-12",
-        "cohort_strength": 1.3217,
+        "cohort_strength": 1.3136,
         "alpha": 0.0006
       },
       {
         "date": "2026-01-13",
-        "cohort_strength": 1.3351,
+        "cohort_strength": 1.3302,
         "alpha": -0.0165
       },
       {
         "date": "2026-01-14",
-        "cohort_strength": 1.2832,
+        "cohort_strength": 1.283,
         "alpha": 0.0287
       },
       {
         "date": "2026-01-15",
-        "cohort_strength": 1.4383,
+        "cohort_strength": 1.4382,
         "alpha": -0.0329
       },
       {
         "date": "2026-01-16",
-        "cohort_strength": 1.556,
+        "cohort_strength": 1.5578,
         "alpha": -0.0134
       },
       {
@@ -492,7 +487,7 @@
       },
       {
         "date": "2026-01-18",
-        "cohort_strength": 1.8372,
+        "cohort_strength": 1.8387,
         "alpha": -0.0115
       },
       {
@@ -502,7 +497,7 @@
       },
       {
         "date": "2026-01-20",
-        "cohort_strength": 1.6716,
+        "cohort_strength": 1.6719,
         "alpha": 0.0147
       },
       {
@@ -512,12 +507,12 @@
       },
       {
         "date": "2026-01-22",
-        "cohort_strength": 1.6755,
+        "cohort_strength": 1.676,
         "alpha": 0.0305
       },
       {
         "date": "2026-01-23",
-        "cohort_strength": 1.6871,
+        "cohort_strength": 1.6869,
         "alpha": -0.0087
       },
       {
@@ -527,22 +522,22 @@
       },
       {
         "date": "2026-01-25",
-        "cohort_strength": 1.6915,
+        "cohort_strength": 1.6914,
         "alpha": 0.032
       },
       {
         "date": "2026-01-26",
-        "cohort_strength": 1.6253,
+        "cohort_strength": 1.6257,
         "alpha": -0.0221
       },
       {
         "date": "2026-01-27",
-        "cohort_strength": 1.582,
+        "cohort_strength": 1.5818,
         "alpha": 0.0176
       },
       {
         "date": "2026-01-28",
-        "cohort_strength": 1.6674,
+        "cohort_strength": 1.6677,
         "alpha": 0.0287
       },
       {
@@ -552,22 +547,22 @@
       },
       {
         "date": "2026-01-30",
-        "cohort_strength": 1.766,
+        "cohort_strength": 1.767,
         "alpha": 0.0167
       },
       {
         "date": "2026-01-31",
-        "cohort_strength": 1.8621,
+        "cohort_strength": 1.8624,
         "alpha": -0.0138
       },
       {
         "date": "2026-02-01",
-        "cohort_strength": 1.7632,
+        "cohort_strength": 1.7634,
         "alpha": -0.0016
       },
       {
         "date": "2026-02-02",
-        "cohort_strength": 1.6392,
+        "cohort_strength": 1.6393,
         "alpha": 0.0072
       },
       {
@@ -582,137 +577,137 @@
       },
       {
         "date": "2026-02-05",
-        "cohort_strength": 1.5548,
+        "cohort_strength": 1.5547,
         "alpha": 0.0039
       },
       {
         "date": "2026-02-06",
-        "cohort_strength": 1.4384,
+        "cohort_strength": 1.4367,
         "alpha": 0.001
       },
       {
         "date": "2026-02-07",
-        "cohort_strength": 1.4408,
+        "cohort_strength": 1.4406,
         "alpha": -0.0095
       },
       {
         "date": "2026-02-08",
-        "cohort_strength": 1.4168,
+        "cohort_strength": 1.4151,
         "alpha": 0.003
       },
       {
         "date": "2026-02-09",
-        "cohort_strength": 1.395,
+        "cohort_strength": 1.3952,
         "alpha": -0.0234
       },
       {
         "date": "2026-02-10",
-        "cohort_strength": 1.3976,
+        "cohort_strength": 1.3977,
         "alpha": -0.0009
       },
       {
         "date": "2026-02-11",
-        "cohort_strength": 1.3916,
+        "cohort_strength": 1.3881,
         "alpha": 0.0099
       },
       {
         "date": "2026-02-12",
-        "cohort_strength": 1.3892,
+        "cohort_strength": 1.3891,
         "alpha": 0.0092
       },
       {
         "date": "2026-02-13",
-        "cohort_strength": 1.3428,
+        "cohort_strength": 1.3431,
         "alpha": 0.0262
       },
       {
         "date": "2026-02-14",
-        "cohort_strength": 1.495,
+        "cohort_strength": 1.4949,
         "alpha": 0.0021
       },
       {
         "date": "2026-02-15",
-        "cohort_strength": 1.5347,
+        "cohort_strength": 1.5346,
         "alpha": 0.0526
       },
       {
         "date": "2026-02-16",
-        "cohort_strength": 1.6067,
+        "cohort_strength": 1.6072,
         "alpha": -0.014
       },
       {
         "date": "2026-02-17",
-        "cohort_strength": 1.4912,
+        "cohort_strength": 1.4914,
         "alpha": 0.0238
       },
       {
         "date": "2026-02-18",
-        "cohort_strength": 1.4749,
+        "cohort_strength": 1.4741,
         "alpha": 0.0122
       },
       {
         "date": "2026-02-19",
-        "cohort_strength": 1.5265,
+        "cohort_strength": 1.5266,
         "alpha": -0.0058
       },
       {
         "date": "2026-02-20",
-        "cohort_strength": 1.5538,
+        "cohort_strength": 1.5542,
         "alpha": -0.0074
       },
       {
         "date": "2026-02-21",
-        "cohort_strength": 1.576,
+        "cohort_strength": 1.5755,
         "alpha": 0.0096
       },
       {
         "date": "2026-02-22",
-        "cohort_strength": 1.5907,
+        "cohort_strength": 1.5913,
         "alpha": 0.0043
       },
       {
         "date": "2026-02-23",
-        "cohort_strength": 1.5201,
+        "cohort_strength": 1.5204,
         "alpha": -0.0138
       },
       {
         "date": "2026-02-24",
-        "cohort_strength": 1.399,
+        "cohort_strength": 1.3991,
         "alpha": -0.0093
       },
       {
         "date": "2026-02-25",
-        "cohort_strength": 1.3985,
+        "cohort_strength": 1.3988,
         "alpha": -0.0009
       },
       {
         "date": "2026-02-26",
-        "cohort_strength": 1.4779,
+        "cohort_strength": 1.4784,
         "alpha": 0.0285
       },
       {
         "date": "2026-02-27",
-        "cohort_strength": 1.5808,
+        "cohort_strength": 1.5809,
         "alpha": 0.0018
       },
       {
         "date": "2026-02-28",
-        "cohort_strength": 1.431,
+        "cohort_strength": 1.4315,
         "alpha": -0.0126
       },
       {
         "date": "2026-03-01",
-        "cohort_strength": 1.4554,
+        "cohort_strength": 1.4556,
         "alpha": -0.003
       },
       {
         "date": "2026-03-02",
-        "cohort_strength": 1.4017,
+        "cohort_strength": 1.4016,
         "alpha": -0.0113
       },
       {
         "date": "2026-03-03",
-        "cohort_strength": 1.3164,
+        "cohort_strength": 1.3165,
         "alpha": -0.0215
       },
       {
@@ -722,42 +717,42 @@
       },
       {
         "date": "2026-03-05",
-        "cohort_strength": 1.4349,
+        "cohort_strength": 1.4345,
         "alpha": -0.0231
       },
       {
         "date": "2026-03-06",
-        "cohort_strength": 1.413,
+        "cohort_strength": 1.4134,
         "alpha": -0.0029
       },
       {
         "date": "2026-03-07",
-        "cohort_strength": 1.4384,
+        "cohort_strength": 1.439,
         "alpha": 0.0102
       },
       {
         "date": "2026-03-08",
-        "cohort_strength": 1.4351,
+        "cohort_strength": 1.435,
         "alpha": 0.0029
       },
       {
         "date": "2026-03-09",
-        "cohort_strength": 1.4019,
+        "cohort_strength": 1.4025,
         "alpha": 0.001
       },
       {
         "date": "2026-03-10",
-        "cohort_strength": 1.3984,
+        "cohort_strength": 1.3985,
         "alpha": -0.0293
       },
       {
         "date": "2026-03-11",
-        "cohort_strength": 1.4193,
+        "cohort_strength": 1.4195,
         "alpha": -0.0039
       },
       {
         "date": "2026-03-12",
-        "cohort_strength": 1.365,
+        "cohort_strength": 1.3655,
         "alpha": -0.0013
       },
       {
@@ -767,37 +762,37 @@
       },
       {
         "date": "2026-03-14",
-        "cohort_strength": 1.4497,
+        "cohort_strength": 1.45,
         "alpha": 0.0338
       },
       {
         "date": "2026-03-15",
-        "cohort_strength": 1.5013,
+        "cohort_strength": 1.5019,
         "alpha": 0.0076
       },
       {
         "date": "2026-03-16",
-        "cohort_strength": 1.5377,
+        "cohort_strength": 1.5379,
         "alpha": 0.0082
       },
       {
         "date": "2026-03-17",
-        "cohort_strength": 1.4731,
+        "cohort_strength": 1.4735,
         "alpha": 0.02
       },
       {
         "date": "2026-03-18",
-        "cohort_strength": 1.4475,
+        "cohort_strength": 1.4476,
         "alpha": -0.0124
       },
       {
         "date": "2026-03-19",
-        "cohort_strength": 1.4021,
+        "cohort_strength": 1.4022,
         "alpha": -0.0033
       },
       {
         "date": "2026-03-20",
-        "cohort_strength": 1.528,
+        "cohort_strength": 1.5277,
         "alpha": 0.0065
       },
       {
@@ -807,27 +802,27 @@
       },
       {
         "date": "2026-03-22",
-        "cohort_strength": 1.3757,
+        "cohort_strength": 1.3754,
         "alpha": 0.0056
       },
       {
         "date": "2026-03-23",
-        "cohort_strength": 1.3943,
+        "cohort_strength": 1.3947,
         "alpha": 0.0079
       },
       {
         "date": "2026-03-24",
-        "cohort_strength": 1.5063,
+        "cohort_strength": 1.5061,
         "alpha": -0.0013
       },
       {
         "date": "2026-03-25",
-        "cohort_strength": 1.4881,
+        "cohort_strength": 1.4883,
         "alpha": 0.0281
       },
       {
         "date": "2026-03-26",
-        "cohort_strength": 1.4135,
+        "cohort_strength": 1.4131,
         "alpha": -0.0069
       },
       {
@@ -837,12 +832,12 @@
       },
       {
         "date": "2026-03-28",
-        "cohort_strength": 1.4857,
+        "cohort_strength": 1.486,
         "alpha": -0.0067
       },
       {
         "date": "2026-03-29",
-        "cohort_strength": 1.4807,
+        "cohort_strength": 1.4805,
         "alpha": 0.0071
       },
       {
@@ -852,12 +847,12 @@
       },
       {
         "date": "2026-03-31",
-        "cohort_strength": 1.3831,
+        "cohort_strength": 1.3834,
         "alpha": -0.0025
       },
       {
         "date": "2026-04-01",
-        "cohort_strength": 1.718,
+        "cohort_strength": 1.7181,
         "alpha": 0.0304
       },
       {
@@ -872,7 +867,7 @@
       },
       {
         "date": "2026-04-04",
-        "cohort_strength": 1.4742,
+        "cohort_strength": 1.4748,
         "alpha": 0.0208
       },
       {
@@ -882,67 +877,67 @@
       },
       {
         "date": "2026-04-06",
-        "cohort_strength": 1.5,
+        "cohort_strength": 1.5003,
         "alpha": -0.0131
       },
       {
         "date": "2026-04-07",
-        "cohort_strength": 1.3989,
+        "cohort_strength": 1.3993,
         "alpha": -0.0204
       },
       {
         "date": "2026-04-08",
-        "cohort_strength": 1.455,
+        "cohort_strength": 1.4542,
         "alpha": 0.0128
       },
       {
         "date": "2026-04-09",
-        "cohort_strength": 1.4575,
+        "cohort_strength": 1.4567,
         "alpha": -0.0148
       },
       {
         "date": "2026-04-10",
-        "cohort_strength": 1.4407,
+        "cohort_strength": 1.4413,
         "alpha": -0.015
       },
       {
         "date": "2026-04-11",
-        "cohort_strength": 1.4229,
+        "cohort_strength": 1.4232,
         "alpha": -0.0307
       },
       {
         "date": "2026-04-12",
-        "cohort_strength": 1.3783,
+        "cohort_strength": 1.3779,
         "alpha": -0.0053
       },
       {
         "date": "2026-04-13",
-        "cohort_strength": 1.3346,
+        "cohort_strength": 1.3349,
         "alpha": -0.0008
       },
       {
         "date": "2026-04-14",
-        "cohort_strength": 1.4114,
+        "cohort_strength": 1.4116,
         "alpha": -0.0083
       },
       {
         "date": "2026-04-15",
-        "cohort_strength": 1.389,
+        "cohort_strength": 1.3885,
         "alpha": -0.0226
       },
       {
         "date": "2026-04-16",
-        "cohort_strength": 1.352,
+        "cohort_strength": 1.3521,
         "alpha": 0.0162
       },
       {
         "date": "2026-04-17",
-        "cohort_strength": 1.3809,
+        "cohort_strength": 1.381,
         "alpha": 0.0442
       },
       {
         "date": "2026-04-18",
-        "cohort_strength": 1.394,
+        "cohort_strength": 1.3942,
         "alpha": -0.022
       },
       {
@@ -952,47 +947,47 @@
       },
       {
         "date": "2026-04-20",
-        "cohort_strength": 1.3446,
+        "cohort_strength": 1.3445,
         "alpha": -0.0175
       },
       {
         "date": "2026-04-21",
-        "cohort_strength": 1.3459,
+        "cohort_strength": 1.3457,
         "alpha": -0.0038
       },
       {
         "date": "2026-04-22",
-        "cohort_strength": 1.3519,
+        "cohort_strength": 1.3516,
         "alpha": -0.0
       },
       {
         "date": "2026-04-23",
-        "cohort_strength": 1.332,
+        "cohort_strength": 1.3328,
         "alpha": -0.0165
       },
       {
         "date": "2026-04-24",
-        "cohort_strength": 1.6131,
+        "cohort_strength": 1.6138,
         "alpha": 0.0471
       },
       {
         "date": "2026-04-25",
-        "cohort_strength": 1.6644,
+        "cohort_strength": 1.6648,
         "alpha": 0.0023
       },
       {
         "date": "2026-04-26",
-        "cohort_strength": 1.608,
+        "cohort_strength": 1.6074,
         "alpha": -0.0053
       },
       {
         "date": "2026-04-27",
-        "cohort_strength": 1.5643,
+        "cohort_strength": 1.5638,
         "alpha": -0.0035
       },
       {
         "date": "2026-04-28",
-        "cohort_strength": 1.5714,
+        "cohort_strength": 1.5715,
         "alpha": 0.0265
       },
       {
@@ -1002,12 +997,12 @@
       },
       {
         "date": "2026-04-30",
-        "cohort_strength": 1.568,
+        "cohort_strength": 1.5682,
         "alpha": -0.0168
       },
       {
         "date": "2026-05-01",
-        "cohort_strength": 1.4913,
+        "cohort_strength": 1.4914,
         "alpha": -0.0026
       },
       {
@@ -1017,102 +1012,102 @@
       },
       {
         "date": "2026-05-03",
-        "cohort_strength": 1.444,
+        "cohort_strength": 1.4438,
         "alpha": 0.0069
       },
       {
         "date": "2026-05-04",
-        "cohort_strength": 1.4237,
+        "cohort_strength": 1.4241,
         "alpha": 0.0011
       },
       {
         "date": "2026-05-05",
-        "cohort_strength": 1.4042,
+        "cohort_strength": 1.4041,
         "alpha": -0.0104
       },
       {
         "date": "2026-05-06",
-        "cohort_strength": 1.4075,
+        "cohort_strength": 1.407,
         "alpha": 0.0111
       },
       {
         "date": "2026-05-07",
-        "cohort_strength": 1.2998,
+        "cohort_strength": 1.3,
         "alpha": 0.0038
       },
       {
         "date": "2026-05-08",
-        "cohort_strength": 1.2939,
+        "cohort_strength": 1.2936,
         "alpha": 0.0146
       },
       {
         "date": "2026-05-09",
-        "cohort_strength": 1.2751,
+        "cohort_strength": 1.2752,
         "alpha": 0.0401
       },
       {
         "date": "2026-05-10",
-        "cohort_strength": 1.2807,
+        "cohort_strength": 1.2806,
         "alpha": -0.0038
       },
       {
         "date": "2026-05-11",
-        "cohort_strength": 1.4127,
+        "cohort_strength": 1.4125,
         "alpha": 0.0315
       },
       {
         "date": "2026-05-12",
-        "cohort_strength": 1.3497,
+        "cohort_strength": 1.3496,
         "alpha": -0.0046
       },
       {
         "date": "2026-05-13",
-        "cohort_strength": 1.3508,
+        "cohort_strength": 1.3506,
         "alpha": -0.0044
       },
       {
         "date": "2026-05-14",
-        "cohort_strength": 1.4424,
+        "cohort_strength": 1.4421,
         "alpha": 0.0021
       },
       {
         "date": "2026-05-15",
-        "cohort_strength": 1.5432,
+        "cohort_strength": 1.5431,
         "alpha": -0.0096
       },
       {
         "date": "2026-05-16",
-        "cohort_strength": 1.475,
+        "cohort_strength": 1.4751,
         "alpha": -0.0254
       },
       {
         "date": "2026-05-17",
-        "cohort_strength": 1.5386,
+        "cohort_strength": 1.5387,
         "alpha": 0.0013
       },
       {
         "date": "2026-05-18",
-        "cohort_strength": 1.451,
+        "cohort_strength": 1.4511,
         "alpha": -0.0078
       },
       {
         "date": "2026-05-19",
-        "cohort_strength": 1.4345,
+        "cohort_strength": 1.4343,
         "alpha": 0.004
       },
       {
         "date": "2026-05-20",
-        "cohort_strength": 1.4556,
+        "cohort_strength": 1.4548,
         "alpha": 0.0219
       },
       {
         "date": "2026-05-21",
-        "cohort_strength": 1.3464,
+        "cohort_strength": 1.3461,
         "alpha": 0.003
       },
       {
         "date": "2026-05-22",
-        "cohort_strength": 1.3968,
+        "cohort_strength": 1.3967,
         "alpha": 0.0237
       },
       {
@@ -1127,12 +1122,12 @@
       },
       {
         "date": "2026-05-25",
-        "cohort_strength": 1.4009,
+        "cohort_strength": 1.4011,
         "alpha": -0.0149
       },
       {
         "date": "2026-05-26",
-        "cohort_strength": 1.2979,
+        "cohort_strength": 1.2978,
         "alpha": 0.0054
       },
       {
@@ -1147,7 +1142,7 @@
       },
       {
         "date": "2026-05-29",
-        "cohort_strength": 1.442,
+        "cohort_strength": 1.4422,
         "alpha": 0.0185
       },
       {
@@ -1157,22 +1152,22 @@
       },
       {
         "date": "2026-05-31",
-        "cohort_strength": 1.4481,
+        "cohort_strength": 1.448,
         "alpha": -0.0035
       },
       {
         "date": "2026-06-01",
-        "cohort_strength": 1.3877,
+        "cohort_strength": 1.3876,
         "alpha": 0.0143
       },
       {
         "date": "2026-06-02",
-        "cohort_strength": 1.4782,
+        "cohort_strength": 1.4784,
         "alpha": 0.0103
       },
       {
         "date": "2026-06-03",
-        "cohort_strength": 1.4002,
+        "cohort_strength": 1.4003,
         "alpha": -0.0065
       },
       {
@@ -1182,17 +1177,17 @@
       },
       {
         "date": "2026-06-05",
-        "cohort_strength": 1.3942,
+        "cohort_strength": 1.3943,
         "alpha": -0.038
       },
       {
         "date": "2026-06-06",
-        "cohort_strength": 1.3504,
+        "cohort_strength": 1.3503,
         "alpha": -0.0497
       },
       {
         "date": "2026-06-07",
-        "cohort_strength": 1.3901,
+        "cohort_strength": 1.39,
         "alpha": 0.0051
       },
       {
@@ -1202,27 +1197,27 @@
       },
       {
         "date": "2026-06-09",
-        "cohort_strength": 1.3384,
+        "cohort_strength": 1.3382,
         "alpha": 0.0033
       },
       {
         "date": "2026-06-10",
-        "cohort_strength": 1.3943,
+        "cohort_strength": 1.3945,
         "alpha": 0.0051
       },
       {
         "date": "2026-06-11",
-        "cohort_strength": 1.467,
+        "cohort_strength": 1.4663,
         "alpha": -0.0151
       },
       {
         "date": "2026-06-12",
-        "cohort_strength": 1.4765,
+        "cohort_strength": 1.476,
         "alpha": 0.0107
       },
       {
         "date": "2026-06-13",
-        "cohort_strength": 1.4967,
+        "cohort_strength": 1.4965,
         "alpha": 0.0202
       },
       {
@@ -1242,32 +1237,32 @@
       },
       {
         "date": "2026-06-17",
-        "cohort_strength": 1.4028,
+        "cohort_strength": 1.4027,
         "alpha": 0.004
       },
       {
         "date": "2026-06-18",
-        "cohort_strength": 1.2694,
+        "cohort_strength": 1.2692,
         "alpha": 0.0086
       },
       {
         "date": "2026-06-19",
-        "cohort_strength": 1.3397,
+        "cohort_strength": 1.3396,
         "alpha": 0.0019
       },
       {
         "date": "2026-06-20",
-        "cohort_strength": 1.3421,
+        "cohort_strength": 1.3425,
         "alpha": -0.0169
       },
       {
         "date": "2026-06-21",
-        "cohort_strength": 1.3659,
+        "cohort_strength": 1.3658,
         "alpha": -0.0085
       },
       {
         "date": "2026-06-22",
-        "cohort_strength": 1.3742,
+        "cohort_strength": 1.3747,
         "alpha": 0.0096
       },
       {
@@ -1277,22 +1272,22 @@
       },
       {
         "date": "2026-06-24",
-        "cohort_strength": 1.4333,
+        "cohort_strength": 1.4329,
         "alpha": -0.0058
       },
       {
         "date": "2026-06-25",
-        "cohort_strength": 1.3753,
+        "cohort_strength": 1.3749,
         "alpha": 0.0027
       },
       {
         "date": "2026-06-26",
-        "cohort_strength": 1.4123,
+        "cohort_strength": 1.4122,
         "alpha": -0.0014
       },
       {
         "date": "2026-06-27",
-        "cohort_strength": 1.4286,
+        "cohort_strength": 1.4283,
         "alpha": 0.0193
       },
       {
@@ -1302,32 +1297,32 @@
       },
       {
         "date": "2026-06-29",
-        "cohort_strength": 1.4748,
+        "cohort_strength": 1.479,
         "alpha": 0.0116
       },
       {
         "date": "2026-06-30",
-        "cohort_strength": 1.4442,
+        "cohort_strength": 1.444,
         "alpha": 0.0048
       },
       {
         "date": "2026-07-01",
-        "cohort_strength": 1.4173,
+        "cohort_strength": 1.4168,
         "alpha": 0.0115
       },
       {
         "date": "2026-07-02",
-        "cohort_strength": 1.4599,
+        "cohort_strength": 1.4598,
         "alpha": -0.0112
       },
       {
         "date": "2026-07-03",
-        "cohort_strength": 1.6566,
+        "cohort_strength": 1.6565,
         "alpha": 0.009
       },
       {
         "date": "2026-07-04",
-        "cohort_strength": 1.6356,
+        "cohort_strength": 1.6355,
         "alpha": 0.0358
       },
       {
@@ -1342,37 +1337,37 @@
       },
       {
         "date": "2026-07-07",
-        "cohort_strength": 1.4404,
+        "cohort_strength": 1.4405,
         "alpha": -0.0113
       },
       {
         "date": "2026-07-08",
-        "cohort_strength": 1.4303,
+        "cohort_strength": 1.4301,
         "alpha": -0.0124
       },
       {
         "date": "2026-07-09",
-        "cohort_strength": 1.3532,
+        "cohort_strength": 1.3529,
         "alpha": -0.0049
       },
       {
         "date": "2026-07-10",
-        "cohort_strength": 1.3606,
+        "cohort_strength": 1.36,
         "alpha": 0.0017
       },
       {
         "date": "2026-07-11",
-        "cohort_strength": 1.414,
+        "cohort_strength": 1.4143,
         "alpha": 0.0064
       },
       {
         "date": "2026-07-12",
-        "cohort_strength": 1.4187,
+        "cohort_strength": 1.4188,
         "alpha": -0.0094
       },
       {
         "date": "2026-07-13",
-        "cohort_strength": 1.3999,
+        "cohort_strength": 1.3994,
         "alpha": -0.0039
       },
       {
@@ -1387,17 +1382,17 @@
       },
       {
         "date": "2026-07-16",
-        "cohort_strength": 1.4777,
+        "cohort_strength": 1.4791,
         "alpha": 0.0317
       },
       {
         "date": "2026-07-17",
-        "cohort_strength": 1.5862,
+        "cohort_strength": 1.5859,
         "alpha": -0.0035
       },
       {
         "date": "2026-07-18",
-        "cohort_strength": 1.5793,
+        "cohort_strength": 1.5795,
         "alpha": -0.0043
       },
       {
@@ -1412,17 +1407,17 @@
       },
       {
         "date": "2026-07-21",
-        "cohort_strength": 1.6507,
+        "cohort_strength": 1.65,
         "alpha": 0.0052
       },
       {
         "date": "2026-07-22",
-        "cohort_strength": 1.6298,
+        "cohort_strength": 1.6297,
         "alpha": -0.0138
       },
       {
         "date": "2026-07-23",
-        "cohort_strength": 1.5947,
+        "cohort_strength": 1.5944,
         "alpha": 0.0059
       },
       {
@@ -1432,32 +1427,32 @@
       },
       {
         "date": "2026-07-25",
-        "cohort_strength": 1.6533,
+        "cohort_strength": 1.6534,
         "alpha": 0.0011
       },
       {
         "date": "2026-07-26",
-        "cohort_strength": 1.6608,
+        "cohort_strength": 1.6606,
         "alpha": 0.0214
       },
       {
         "date": "2026-07-27",
-        "cohort_strength": 1.4965,
+        "cohort_strength": 1.4966,
         "alpha": 0.0241
       },
       {
         "date": "2026-07-28",
-        "cohort_strength": 1.5945,
+        "cohort_strength": 1.5953,
         "alpha": -0.0144
       },
       {
         "date": "2026-07-29",
-        "cohort_strength": 1.4837,
+        "cohort_strength": 1.4844,
         "alpha": -0.0167
       },
       {
         "date": "2026-07-30",
-        "cohort_strength": 1.3997,
+        "cohort_strength": 1.3996,
         "alpha": -0.0043
       },
       {
@@ -1467,12 +1462,12 @@
       },
       {
         "date": "2026-08-01",
-        "cohort_strength": 1.7186,
+        "cohort_strength": 1.7185,
         "alpha": 0.0174
       },
       {
         "date": "2026-08-02",
-        "cohort_strength": 1.7344,
+        "cohort_strength": 1.734,
         "alpha": 0.0054
       },
       {
@@ -1482,12 +1477,12 @@
       },
       {
         "date": "2026-08-04",
-        "cohort_strength": 1.3941,
+        "cohort_strength": 1.3938,
         "alpha": 0.0102
       },
       {
         "date": "2026-08-05",
-        "cohort_strength": 1.5668,
+        "cohort_strength": 1.5667,
         "alpha": 0.0028
       },
       {
@@ -1507,42 +1502,42 @@
       },
       {
         "date": "2026-08-09",
-        "cohort_strength": 1.5389,
+        "cohort_strength": 1.5387,
         "alpha": 0.0143
       },
       {
         "date": "2026-08-10",
-        "cohort_strength": 1.601,
+        "cohort_strength": 1.6001,
         "alpha": 0.0096
       },
       {
         "date": "2026-08-11",
-        "cohort_strength": 1.5786,
+        "cohort_strength": 1.5794,
         "alpha": 0.0133
       },
       {
         "date": "2026-08-12",
-        "cohort_strength": 1.5681,
+        "cohort_strength": 1.5685,
         "alpha": 0.0126
       },
       {
         "date": "2026-08-13",
-        "cohort_strength": 1.5619,
+        "cohort_strength": 1.5614,
         "alpha": -0.0164
       },
       {
         "date": "2026-08-14",
-        "cohort_strength": 1.5049,
+        "cohort_strength": 1.5048,
         "alpha": 0.0066
       },
       {
         "date": "2026-08-15",
-        "cohort_strength": 1.5312,
+        "cohort_strength": 1.531,
         "alpha": 0.0037
       },
       {
         "date": "2026-08-16",
-        "cohort_strength": 1.4551,
+        "cohort_strength": 1.4553,
         "alpha": -0.0007
       },
       {
@@ -1552,12 +1547,12 @@
       },
       {
         "date": "2026-08-18",
-        "cohort_strength": 1.4446,
+        "cohort_strength": 1.4445,
         "alpha": -0.0088
       },
       {
         "date": "2026-08-19",
-        "cohort_strength": 1.5647,
+        "cohort_strength": 1.5645,
         "alpha": 0.01
       },
       {
@@ -1567,22 +1562,22 @@
       },
       {
         "date": "2026-08-21",
-        "cohort_strength": 1.7512,
+        "cohort_strength": 1.7518,
         "alpha": 0.0209
       },
       {
         "date": "2026-08-22",
-        "cohort_strength": 1.55,
+        "cohort_strength": 1.5499,
         "alpha": 0.0511
       },
       {
         "date": "2026-08-23",
-        "cohort_strength": 1.6559,
+        "cohort_strength": 1.6566,
         "alpha": 0.0602
       },
       {
         "date": "2026-08-24",
-        "cohort_strength": 1.6164,
+        "cohort_strength": 1.6166,
         "alpha": 0.0279
       },
       {
@@ -1592,37 +1587,37 @@
       },
       {
         "date": "2026-08-26",
-        "cohort_strength": 1.5504,
+        "cohort_strength": 1.5503,
         "alpha": -0.0347
       },
       {
         "date": "2026-08-27",
-        "cohort_strength": 1.528,
+        "cohort_strength": 1.5281,
         "alpha": 0.0256
       },
       {
         "date": "2026-08-28",
-        "cohort_strength": 1.5143,
+        "cohort_strength": 1.5147,
         "alpha": -0.0001
       },
       {
         "date": "2026-08-29",
-        "cohort_strength": 1.5756,
+        "cohort_strength": 1.576,
         "alpha": 0.0083
       },
       {
         "date": "2026-08-30",
-        "cohort_strength": 1.4443,
+        "cohort_strength": 1.4442,
         "alpha": 0.0024
       },
       {
         "date": "2026-08-31",
-        "cohort_strength": 1.3585,
+        "cohort_strength": 1.357,
         "alpha": -0.0343
       },
       {
         "date": "2026-09-01",
-        "cohort_strength": 1.3478,
+        "cohort_strength": 1.3464,
         "alpha": 0.0377
       },
       {
@@ -1632,27 +1627,27 @@
       },
       {
         "date": "2026-09-03",
-        "cohort_strength": 1.3354,
+        "cohort_strength": 1.3347,
         "alpha": 0.0102
       },
       {
         "date": "2026-09-04",
-        "cohort_strength": 1.3799,
+        "cohort_strength": 1.3797,
         "alpha": 0.0163
       },
       {
         "date": "2026-09-05",
-        "cohort_strength": 1.385,
+        "cohort_strength": 1.3843,
         "alpha": -0.0078
       },
       {
         "date": "2026-09-06",
-        "cohort_strength": 1.3788,
+        "cohort_strength": 1.3789,
         "alpha": 0.0564
       },
       {
         "date": "2026-09-07",
-        "cohort_strength": 1.3569,
+        "cohort_strength": 1.3568,
         "alpha": 0.0411
       },
       {
@@ -1662,27 +1657,27 @@
       },
       {
         "date": "2026-09-09",
-        "cohort_strength": 1.4727,
+        "cohort_strength": 1.4725,
         "alpha": 0.0811
       },
       {
         "date": "2026-09-10",
-        "cohort_strength": 1.3905,
+        "cohort_strength": 1.3902,
         "alpha": -0.0484
       },
       {
         "date": "2026-09-11",
-        "cohort_strength": 1.4489,
+        "cohort_strength": 1.4486,
         "alpha": 0.0004
       },
       {
         "date": "2026-09-12",
-        "cohort_strength": 1.4045,
+        "cohort_strength": 1.4044,
         "alpha": 0.0064
       },
       {
         "date": "2026-09-13",
-        "cohort_strength": 1.4205,
+        "cohort_strength": 1.4206,
         "alpha": 0.003
       },
       {
@@ -1702,17 +1697,17 @@
       },
       {
         "date": "2026-09-17",
-        "cohort_strength": 1.2504,
+        "cohort_strength": 1.2506,
         "alpha": 0.0223
       },
       {
         "date": "2026-09-18",
-        "cohort_strength": 1.331,
+        "cohort_strength": 1.3305,
         "alpha": 0.0456
       },
       {
         "date": "2026-09-19",
-        "cohort_strength": 1.3246,
+        "cohort_strength": 1.3241,
         "alpha": 0.0171
       },
       {
@@ -1727,17 +1722,17 @@
       },
       {
         "date": "2026-09-22",
-        "cohort_strength": 1.3044,
+        "cohort_strength": 1.3048,
         "alpha": 0.038
       },
       {
         "date": "2026-09-23",
-        "cohort_strength": 1.3212,
+        "cohort_strength": 1.3213,
         "alpha": 0.0438
       },
       {
         "date": "2026-09-24",
-        "cohort_strength": 1.2535,
+        "cohort_strength": 1.2533,
         "alpha": -0.0438
       },
       {
@@ -1747,17 +1742,17 @@
       },
       {
         "date": "2026-09-26",
-        "cohort_strength": 1.3524,
+        "cohort_strength": 1.352,
         "alpha": 0.0591
       },
       {
         "date": "2026-09-27",
-        "cohort_strength": 1.3774,
+        "cohort_strength": 1.3773,
         "alpha": -0.0082
       },
       {
         "date": "2026-09-28",
-        "cohort_strength": 1.3837,
+        "cohort_strength": 1.3841,
         "alpha": 0.0238
       },
       {
@@ -1767,112 +1762,112 @@
       },
       {
         "date": "2026-09-30",
-        "cohort_strength": 1.5126,
+        "cohort_strength": 1.5127,
         "alpha": -0.0041
       },
       {
         "date": "2026-10-01",
-        "cohort_strength": 1.4901,
+        "cohort_strength": 1.491,
         "alpha": 0.0041
       },
       {
         "date": "2026-10-02",
-        "cohort_strength": 1.5443,
+        "cohort_strength": 1.5429,
         "alpha": -0.0198
       },
       {
         "date": "2026-10-03",
-        "cohort_strength": 1.5926,
+        "cohort_strength": 1.5928,
         "alpha": -0.0124
       },
       {
         "date": "2026-10-04",
-        "cohort_strength": 1.5414,
+        "cohort_strength": 1.5412,
         "alpha": 0.0197
       },
       {
         "date": "2026-10-05",
-        "cohort_strength": 1.5296,
+        "cohort_strength": 1.5294,
         "alpha": 0.0018
       },
       {
         "date": "2026-10-06",
-        "cohort_strength": 1.4754,
+        "cohort_strength": 1.4755,
         "alpha": 0.0062
       },
       {
         "date": "2026-10-07",
-        "cohort_strength": 1.2393,
+        "cohort_strength": 1.2392,
         "alpha": -0.0085
       },
       {
         "date": "2026-10-08",
-        "cohort_strength": 1.4354,
+        "cohort_strength": 1.4359,
         "alpha": -0.0186
       },
       {
         "date": "2026-10-09",
-        "cohort_strength": 1.3509,
+        "cohort_strength": 1.3491,
         "alpha": 0.0014
       },
       {
         "date": "2026-10-10",
-        "cohort_strength": 1.3906,
+        "cohort_strength": 1.3905,
         "alpha": 0.0324
       },
       {
         "date": "2026-10-11",
-        "cohort_strength": 1.368,
+        "cohort_strength": 1.3677,
         "alpha": 0.04
       },
       {
         "date": "2026-10-12",
-        "cohort_strength": 1.3664,
+        "cohort_strength": 1.3661,
         "alpha": 0.0298
       },
       {
         "date": "2026-10-13",
-        "cohort_strength": 1.3935,
+        "cohort_strength": 1.3931,
         "alpha": -0.0203
       },
       {
         "date": "2026-10-14",
-        "cohort_strength": 1.3376,
+        "cohort_strength": 1.3375,
         "alpha": 0.0079
       },
       {
         "date": "2026-10-15",
-        "cohort_strength": 1.386,
+        "cohort_strength": 1.3859,
         "alpha": -0.0099
       },
       {
         "date": "2026-10-16",
-        "cohort_strength": 1.3973,
+        "cohort_strength": 1.3972,
         "alpha": 0.0066
       },
       {
         "date": "2026-10-17",
-        "cohort_strength": 1.3966,
+        "cohort_strength": 1.3964,
         "alpha": 0.0141
       },
       {
         "date": "2026-10-18",
-        "cohort_strength": 1.3802,
+        "cohort_strength": 1.3798,
         "alpha": -0.0242
       },
       {
         "date": "2026-10-19",
-        "cohort_strength": 1.3974,
+        "cohort_strength": 1.3975,
         "alpha": -0.005
       },
       {
         "date": "2026-10-20",
-        "cohort_strength": 1.41,
+        "cohort_strength": 1.4099,
         "alpha": 0.0153
       },
       {
         "date": "2026-10-21",
-        "cohort_strength": 1.4028,
+        "cohort_strength": 1.4031,
         "alpha": 0.0122
       },
       {
@@ -1882,42 +1877,42 @@
       },
       {
         "date": "2026-10-23",
-        "cohort_strength": 1.4702,
+        "cohort_strength": 1.4697,
         "alpha": -0.0111
       },
       {
         "date": "2026-10-24",
-        "cohort_strength": 1.4939,
+        "cohort_strength": 1.4938,
         "alpha": 0.0015
       },
       {
         "date": "2026-10-25",
-        "cohort_strength": 1.5097,
+        "cohort_strength": 1.5095,
         "alpha": -0.0048
       },
       {
         "date": "2026-10-26",
-        "cohort_strength": 1.5438,
+        "cohort_strength": 1.5431,
         "alpha": -0.0067
       },
       {
         "date": "2026-10-27",
-        "cohort_strength": 1.4153,
+        "cohort_strength": 1.4152,
         "alpha": 0.0027
       },
       {
         "date": "2026-10-28",
-        "cohort_strength": 1.4861,
+        "cohort_strength": 1.4858,
         "alpha": 0.0024
       },
       {
         "date": "2026-10-29",
-        "cohort_strength": 1.5068,
+        "cohort_strength": 1.507,
         "alpha": 0.0118
       },
       {
         "date": "2026-10-30",
-        "cohort_strength": 1.515,
+        "cohort_strength": 1.5145,
         "alpha": -0.0192
       },
       {
@@ -1927,32 +1922,32 @@
       },
       {
         "date": "2026-11-01",
-        "cohort_strength": 1.4447,
+        "cohort_strength": 1.4448,
         "alpha": -0.0095
       },
       {
         "date": "2026-11-02",
-        "cohort_strength": 1.3555,
+        "cohort_strength": 1.3554,
         "alpha": -0.0023
       },
       {
         "date": "2026-11-03",
-        "cohort_strength": 1.3647,
+        "cohort_strength": 1.3646,
         "alpha": -0.0062
       },
       {
         "date": "2026-11-04",
-        "cohort_strength": 1.3314,
+        "cohort_strength": 1.3313,
         "alpha": -0.0023
       },
       {
         "date": "2026-11-05",
-        "cohort_strength": 1.3012,
+        "cohort_strength": 1.3013,
         "alpha": -0.0319
       },
       {
         "date": "2026-11-06",
-        "cohort_strength": 1.3322,
+        "cohort_strength": 1.3319,
         "alpha": -0.0089
       },
       {
@@ -1962,52 +1957,52 @@
       },
       {
         "date": "2026-11-08",
-        "cohort_strength": 1.3025,
+        "cohort_strength": 1.3026,
         "alpha": -0.0083
       },
       {
         "date": "2026-11-09",
-        "cohort_strength": 1.3959,
+        "cohort_strength": 1.3958,
         "alpha": -0.0279
       },
       {
         "date": "2026-11-10",
-        "cohort_strength": 1.388,
+        "cohort_strength": 1.3874,
         "alpha": 0.0265
       },
       {
         "date": "2026-11-11",
-        "cohort_strength": 1.3439,
+        "cohort_strength": 1.3438,
         "alpha": 0.0153
       },
       {
         "date": "2026-11-12",
-        "cohort_strength": 1.3259,
+        "cohort_strength": 1.3256,
         "alpha": -0.022
       },
       {
         "date": "2026-11-13",
-        "cohort_strength": 1.3765,
+        "cohort_strength": 1.3766,
         "alpha": 0.0293
       },
       {
         "date": "2026-11-14",
-        "cohort_strength": 1.5023,
+        "cohort_strength": 1.5017,
         "alpha": 0.0185
       },
       {
         "date": "2026-11-15",
-        "cohort_strength": 1.3506,
+        "cohort_strength": 1.3507,
         "alpha": -0.0348
       },
       {
         "date": "2026-11-16",
-        "cohort_strength": 1.3036,
+        "cohort_strength": 1.3037,
         "alpha": 0.0185
       },
       {
         "date": "2026-11-17",
-        "cohort_strength": 1.2928,
+        "cohort_strength": 1.2929,
         "alpha": -0.0039
       },
       {
@@ -2017,97 +2012,97 @@
       },
       {
         "date": "2026-11-19",
-        "cohort_strength": 1.3061,
+        "cohort_strength": 1.3062,
         "alpha": 0.0105
       },
       {
         "date": "2026-11-20",
-        "cohort_strength": 1.3027,
+        "cohort_strength": 1.3037,
         "alpha": 0.0051
       },
       {
         "date": "2026-11-21",
-        "cohort_strength": 1.3281,
+        "cohort_strength": 1.3285,
         "alpha": -0.0091
       },
       {
         "date": "2026-11-22",
-        "cohort_strength": 1.364,
+        "cohort_strength": 1.3639,
         "alpha": -0.0235
       },
       {
         "date": "2026-11-23",
-        "cohort_strength": 1.3889,
+        "cohort_strength": 1.389,
         "alpha": 0.0022
       },
       {
         "date": "2026-11-24",
-        "cohort_strength": 1.3215,
+        "cohort_strength": 1.3219,
         "alpha": 0.0173
       },
       {
         "date": "2026-11-25",
-        "cohort_strength": 1.5078,
+        "cohort_strength": 1.5079,
         "alpha": -0.0007
       },
       {
         "date": "2026-11-26",
-        "cohort_strength": 1.4018,
+        "cohort_strength": 1.4026,
         "alpha": 0.0178
       },
       {
         "date": "2026-11-27",
-        "cohort_strength": 1.4929,
+        "cohort_strength": 1.4942,
         "alpha": 0.0028
       },
       {
         "date": "2026-11-28",
-        "cohort_strength": 1.3767,
+        "cohort_strength": 1.3766,
         "alpha": -0.0002
       },
       {
         "date": "2026-11-29",
-        "cohort_strength": 1.5421,
+        "cohort_strength": 1.5426,
         "alpha": -0.079
       },
       {
         "date": "2026-11-30",
-        "cohort_strength": 1.339,
+        "cohort_strength": 1.3393,
         "alpha": -0.0203
       },
       {
         "date": "2026-12-01",
-        "cohort_strength": 1.454,
+        "cohort_strength": 1.4551,
         "alpha": 0.006
       },
       {
         "date": "2026-12-02",
-        "cohort_strength": 1.4985,
+        "cohort_strength": 1.4999,
         "alpha": 0.0152
       },
       {
         "date": "2026-12-03",
-        "cohort_strength": 1.4232,
+        "cohort_strength": 1.4226,
         "alpha": -0.016
       },
       {
         "date": "2026-12-04",
-        "cohort_strength": 1.3459,
+        "cohort_strength": 1.3457,
         "alpha": 0.0973
       },
       {
         "date": "2026-12-05",
-        "cohort_strength": 1.4089,
+        "cohort_strength": 1.4093,
         "alpha": -0.003
       },
       {
         "date": "2026-12-06",
-        "cohort_strength": 1.4351,
+        "cohort_strength": 1.4356,
         "alpha": 0.0711
       },
       {
         "date": "2026-12-07",
-        "cohort_strength": 1.4854,
+        "cohort_strength": 1.486,
         "alpha": -0.039
       },
       {
@@ -2117,7 +2112,7 @@
       },
       {
         "date": "2026-12-09",
-        "cohort_strength": 1.4826,
+        "cohort_strength": 1.4827,
         "alpha": -0.0187
       },
       {
