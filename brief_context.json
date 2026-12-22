@@ -1,7 +1,7 @@
 {
   "as_of_date": "2026-12-21",
-  "updated_date": "2026-12-22",
-  "publish_str": "2026-12-22 (화) 10:44 KST",
+  "updated_date": "2026-12-23",
+  "publish_str": "2026-12-23 (수) 08:55 KST",
   "summary": {
     "market": "코생지 TOP 10의 24시간 평균 변동은 -2.11%로, 비트코인 대비 -0.78%p 낮았다.",
     "pattern": "TOP 10 중 1개 종목이 과매도 구간(RSI 35 이하)에 분포하며, 소셜 관심도가 우세한 종목이 다수다.",
@@ -27,7 +27,7 @@
       "rank": 2,
       "symbol": "ETH",
       "logo_url": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628",
-      "clm": 1.7158,
+      "clm": 1.7169,
       "h24": -1.44,
       "rsi": 60.4,
       "driver": "SOCIAL",
@@ -38,7 +38,7 @@
       "rank": 5,
       "symbol": "SOL",
       "logo_url": "https://coin-images.coingecko.com/coins/images/4128/large/solana.png?1718769756",
-      "clm": 1.512,
+      "clm": 1.5125,
       "h24": -1.31,
       "rsi": 46.0,
       "driver": "SOCIAL",
@@ -49,7 +49,7 @@
       "rank": 10,
       "symbol": "XRP",
       "logo_url": "https://coin-images.coingecko.com/coins/images/44/large/xrp-symbol-white-128.png?1696501442",
-      "clm": 0.8891,
+      "clm": 0.8878,
       "h24": -1.89,
       "rsi": 51.9,
       "driver": "SOCIAL",
@@ -62,7 +62,7 @@
       "rank": 1,
       "symbol": "XPL",
       "logo_url": "https://coin-images.coingecko.com/coins/images/66489/large/Plasma-symbol-green-1.png?1755142558",
-      "clm": 1.8229,
+      "clm": 1.825,
       "h24": -5.58,
       "rsi": 54.1,
       "driver": "SOCIAL",
@@ -78,7 +78,7 @@
       "rank": 2,
       "symbol": "ETH",
       "logo_url": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628",
-      "clm": 1.7158,
+      "clm": 1.7169,
       "h24": -1.44,
       "rsi": 60.4,
       "driver": "SOCIAL",
@@ -94,7 +94,7 @@
       "rank": 3,
       "symbol": "DOT",
       "logo_url": "https://coin-images.coingecko.com/coins/images/12171/large/polkadot.jpg?1766533446",
-      "clm": 1.7069,
+      "clm": 1.7093,
       "h24": -2.21,
       "rsi": 69.0,
       "driver": "SOCIAL",
@@ -110,7 +110,7 @@
       "rank": 4,
       "symbol": "ATOM",
       "logo_url": "https://coin-images.coingecko.com/coins/images/1481/large/cosmos_hub.png?1696502525",
-      "clm": 1.6002,
+      "clm": 1.5969,
       "h24": -4.49,
       "rsi": 28.2,
       "driver": "SOCIAL",
@@ -126,15 +126,15 @@
       "rank": 5,
       "symbol": "SOL",
       "logo_url": "https://coin-images.coingecko.com/coins/images/4128/large/solana.png?1718769756",
-      "clm": 1.512,
+      "clm": 1.5125,
       "h24": -1.31,
       "rsi": 46.0,
       "driver": "SOCIAL",
       "driver_kr": "소셜",
       "comment": "소셜 관심도가 높음",
       "contrib": {
-        "onchain": 49,
-        "social": 51,
+        "onchain": 48,
+        "social": 52,
         "momentum": 0
       }
     },
@@ -142,7 +142,7 @@
       "rank": 6,
       "symbol": "CC",
       "logo_url": "https://coin-images.coingecko.com/coins/images/70468/large/Canton-Ticker_%281%29.png?1762826299",
-      "clm": 1.4643,
+      "clm": 1.4666,
       "h24": -3.11,
       "rsi": 57.0,
       "driver": "SOCIAL",
@@ -158,7 +158,7 @@
       "rank": 7,
       "symbol": "ETC",
       "logo_url": "https://coin-images.coingecko.com/coins/images/453/large/ethereum-classic-logo.png?1696501717",
-      "clm": 1.0642,
+      "clm": 1.0283,
       "h24": 0.09,
       "rsi": 60.8,
       "driver": "SOCIAL",
@@ -174,7 +174,7 @@
       "rank": 8,
       "symbol": "PEPE",
       "logo_url": "https://coin-images.coingecko.com/coins/images/29850/large/pepe-token.jpeg?1696528776",
-      "clm": 0.9667,
+      "clm": 0.9665,
       "h24": -2.73,
       "rsi": 68.3,
       "driver": "ONCHAIN",
@@ -190,7 +190,7 @@
       "rank": 9,
       "symbol": "ALGO",
       "logo_url": "https://coin-images.coingecko.com/coins/images/4380/large/download.png?1696504978",
-      "clm": 0.9262,
+      "clm": 0.928,
       "h24": 1.58,
       "rsi": 37.4,
       "driver": "SOCIAL",
@@ -206,7 +206,7 @@
       "rank": 10,
       "symbol": "XRP",
       "logo_url": "https://coin-images.coingecko.com/coins/images/44/large/xrp-symbol-white-128.png?1696501442",
-      "clm": 0.8891,
+      "clm": 0.8878,
       "h24": -1.89,
       "rsi": 51.9,
       "driver": "SOCIAL",
@@ -224,7 +224,7 @@
       "rank": 1,
       "symbol": "XPL",
       "x": 54.1,
-      "y": 1.8229,
+      "y": 1.825,
       "h24": -5.58,
       "quadrant": "관심",
       "label": "1위 XPL -5.6%"
@@ -233,7 +233,7 @@
       "rank": 2,
       "symbol": "ETH",
       "x": 60.4,
-      "y": 1.7158,
+      "y": 1.7169,
       "h24": -1.44,
       "quadrant": "관심",
       "label": "2위 ETH -1.4%"
@@ -242,7 +242,7 @@
       "rank": 3,
       "symbol": "DOT",
       "x": 69.0,
-      "y": 1.7069,
+      "y": 1.7093,
       "h24": -2.21,
       "quadrant": "관심",
       "label": "3위 DOT -2.2%"
@@ -251,7 +251,7 @@
       "rank": 4,
       "symbol": "ATOM",
       "x": 28.2,
-      "y": 1.6002,
+      "y": 1.5969,
       "h24": -4.49,
       "quadrant": "관심",
       "label": "4위 ATOM -4.5%"
@@ -260,7 +260,7 @@
       "rank": 5,
       "symbol": "SOL",
       "x": 46.0,
-      "y": 1.512,
+      "y": 1.5125,
       "h24": -1.31,
       "quadrant": "관심",
       "label": "5위 SOL -1.3%"
@@ -269,7 +269,7 @@
       "rank": 6,
       "symbol": "CC",
       "x": 57.0,
-      "y": 1.4643,
+      "y": 1.4666,
       "h24": -3.11,
       "quadrant": "관망",
       "label": "6위 CC -3.1%"
@@ -278,7 +278,7 @@
       "rank": 7,
       "symbol": "ETC",
       "x": 60.8,
-      "y": 1.0642,
+      "y": 1.0283,
       "h24": 0.09,
       "quadrant": "관망",
       "label": "7위 ETC +0.1%"
@@ -287,7 +287,7 @@
       "rank": 8,
       "symbol": "PEPE",
       "x": 68.3,
-      "y": 0.9667,
+      "y": 0.9665,
       "h24": -2.73,
       "quadrant": "관망",
       "label": "8위 PEPE -2.7%"
@@ -296,7 +296,7 @@
       "rank": 9,
       "symbol": "ALGO",
       "x": 37.4,
-      "y": 0.9262,
+      "y": 0.928,
       "h24": 1.58,
       "quadrant": "관망",
       "label": "9위 ALGO +1.6%"
@@ -305,7 +305,7 @@
       "rank": 10,
       "symbol": "XRP",
       "x": 51.9,
-      "y": 0.8891,
+      "y": 0.8878,
       "h24": -1.89,
       "quadrant": "관망",
       "label": "10위 XRP -1.9%"
@@ -325,11 +325,6 @@
     "as_of": "2026-12-21",
     "unit": "cohort_strength = Top10 평균 CLM (코호트 강도) / alpha = Top10 24h 평균 − BTC 24h (contemporaneous 동시점 상대강도, 포워드 수익 아님)",
     "series": [
-      {
-        "date": "2025-12-22",
-        "cohort_strength": 1.4001,
-        "alpha": -0.0208
-      },
       {
         "date": "2025-12-23",
         "cohort_strength": 1.4627,
@@ -362,7 +357,7 @@
       },
       {
         "date": "2025-12-29",
-        "cohort_strength": 1.5871,
+        "cohort_strength": 1.4754,
         "alpha": 0.0138
       },
       {
@@ -2147,7 +2142,7 @@
       },
       {
         "date": "2026-12-21",
-        "cohort_strength": 1.3668,
+        "cohort_strength": 1.3638,
         "alpha": -0.0078
       }
     ],
