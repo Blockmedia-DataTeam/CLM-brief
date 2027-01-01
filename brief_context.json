@@ -1,7 +1,7 @@
 {
   "as_of_date": "2026-12-30",
-  "updated_date": "2026-12-31",
-  "publish_str": "2026-12-31 (목) 09:35 KST",
+  "updated_date": "2027-01-01",
+  "publish_str": "2027-01-01 (금) 09:52 KST",
   "summary": {
     "market": "코생지 TOP 10의 24시간 평균 변동은 -1.24%로, 비트코인 대비 +0.70%p 높았다.",
     "pattern": "TOP 10 중 0개 종목이 과매도 구간(RSI 35 이하)에 분포하며, 소셜 관심도가 우세한 종목이 다수다.",
@@ -27,7 +27,7 @@
       "rank": 2,
       "symbol": "ETH",
       "logo_url": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628",
-      "clm": 1.9493,
+      "clm": 1.9452,
       "h24": -2.34,
       "rsi": 65.8,
       "driver": "SOCIAL",
@@ -38,7 +38,7 @@
       "rank": 3,
       "symbol": "SOL",
       "logo_url": "https://coin-images.coingecko.com/coins/images/4128/large/solana.png?1718769756",
-      "clm": 1.7062,
+      "clm": 1.7051,
       "h24": -1.23,
       "rsi": 62.8,
       "driver": "SOCIAL",
@@ -49,7 +49,7 @@
       "rank": 9,
       "symbol": "XRP",
       "logo_url": "https://coin-images.coingecko.com/coins/images/44/large/xrp-symbol-white-128.png?1696501442",
-      "clm": 1.0697,
+      "clm": 1.0753,
       "h24": -2.94,
       "rsi": 51.8,
       "driver": "SOCIAL",
@@ -78,7 +78,7 @@
       "rank": 2,
       "symbol": "ETH",
       "logo_url": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628",
-      "clm": 1.9493,
+      "clm": 1.9452,
       "h24": -2.34,
       "rsi": 65.8,
       "driver": "SOCIAL",
@@ -94,7 +94,7 @@
       "rank": 3,
       "symbol": "SOL",
       "logo_url": "https://coin-images.coingecko.com/coins/images/4128/large/solana.png?1718769756",
-      "clm": 1.7062,
+      "clm": 1.7051,
       "h24": -1.23,
       "rsi": 62.8,
       "driver": "SOCIAL",
@@ -110,7 +110,7 @@
       "rank": 4,
       "symbol": "XPL",
       "logo_url": "https://coin-images.coingecko.com/coins/images/66489/large/Plasma-symbol-green-1.png?1755142558",
-      "clm": 1.6366,
+      "clm": 1.6319,
       "h24": 0.28,
       "rsi": 50.3,
       "driver": "SOCIAL",
@@ -118,15 +118,15 @@
       "comment": "소셜 관심도가 높음",
       "contrib": {
         "onchain": 0,
-        "social": 72,
-        "momentum": 28
+        "social": 71,
+        "momentum": 29
       }
     },
     {
       "rank": 5,
       "symbol": "DOT",
       "logo_url": "https://coin-images.coingecko.com/coins/images/12171/large/polkadot.jpg?1766533446",
-      "clm": 1.43,
+      "clm": 1.4271,
       "h24": -0.95,
       "rsi": 45.2,
       "driver": "SOCIAL",
@@ -142,7 +142,7 @@
       "rank": 6,
       "symbol": "ETC",
       "logo_url": "https://coin-images.coingecko.com/coins/images/453/large/ethereum-classic-logo.png?1696501717",
-      "clm": 1.4207,
+      "clm": 1.4148,
       "h24": -1.92,
       "rsi": 53.7,
       "driver": "SOCIAL",
@@ -158,7 +158,7 @@
       "rank": 7,
       "symbol": "TAO",
       "logo_url": "https://coin-images.coingecko.com/coins/images/28452/large/ARUsPeNQ_400x400.jpeg?1696527447",
-      "clm": 1.3723,
+      "clm": 1.3674,
       "h24": -0.04,
       "rsi": 72.3,
       "driver": "SOCIAL",
@@ -174,7 +174,7 @@
       "rank": 8,
       "symbol": "TRUMP",
       "logo_url": "https://coin-images.coingecko.com/coins/images/53746/large/trump.png?1737171561",
-      "clm": 1.2095,
+      "clm": 1.2026,
       "h24": -1.22,
       "rsi": 49.8,
       "driver": "SOCIAL",
@@ -190,7 +190,7 @@
       "rank": 9,
       "symbol": "XRP",
       "logo_url": "https://coin-images.coingecko.com/coins/images/44/large/xrp-symbol-white-128.png?1696501442",
-      "clm": 1.0697,
+      "clm": 1.0753,
       "h24": -2.94,
       "rsi": 51.8,
       "driver": "SOCIAL",
@@ -206,7 +206,7 @@
       "rank": 10,
       "symbol": "PEPE",
       "logo_url": "https://coin-images.coingecko.com/coins/images/29850/large/pepe-token.jpeg?1696528776",
-      "clm": 1.0219,
+      "clm": 1.0228,
       "h24": 0.31,
       "rsi": 61.1,
       "driver": "ONCHAIN",
@@ -233,7 +233,7 @@
       "rank": 2,
       "symbol": "ETH",
       "x": 65.8,
-      "y": 1.9493,
+      "y": 1.9452,
       "h24": -2.34,
       "quadrant": "관심",
       "label": "2위 ETH -2.3%"
@@ -242,7 +242,7 @@
       "rank": 3,
       "symbol": "SOL",
       "x": 62.8,
-      "y": 1.7062,
+      "y": 1.7051,
       "h24": -1.23,
       "quadrant": "관심",
       "label": "3위 SOL -1.2%"
@@ -251,7 +251,7 @@
       "rank": 4,
       "symbol": "XPL",
       "x": 50.3,
-      "y": 1.6366,
+      "y": 1.6319,
       "h24": 0.28,
       "quadrant": "관심",
       "label": "4위 XPL +0.3%"
@@ -260,7 +260,7 @@
       "rank": 5,
       "symbol": "DOT",
       "x": 45.2,
-      "y": 1.43,
+      "y": 1.4271,
       "h24": -0.95,
       "quadrant": "관망",
       "label": "5위 DOT -1.0%"
@@ -269,7 +269,7 @@
       "rank": 6,
       "symbol": "ETC",
       "x": 53.7,
-      "y": 1.4207,
+      "y": 1.4148,
       "h24": -1.92,
       "quadrant": "관망",
       "label": "6위 ETC -1.9%"
@@ -278,7 +278,7 @@
       "rank": 7,
       "symbol": "TAO",
       "x": 72.3,
-      "y": 1.3723,
+      "y": 1.3674,
       "h24": -0.04,
       "quadrant": "과열 주의",
       "label": "7위 TAO -0.0%"
@@ -287,7 +287,7 @@
       "rank": 8,
       "symbol": "TRUMP",
       "x": 49.8,
-      "y": 1.2095,
+      "y": 1.2026,
       "h24": -1.22,
       "quadrant": "관망",
       "label": "8위 TRUMP -1.2%"
@@ -296,7 +296,7 @@
       "rank": 9,
       "symbol": "XRP",
       "x": 51.8,
-      "y": 1.0697,
+      "y": 1.0753,
       "h24": -2.94,
       "quadrant": "관망",
       "label": "9위 XRP -2.9%"
@@ -305,7 +305,7 @@
       "rank": 10,
       "symbol": "PEPE",
       "x": 61.1,
-      "y": 1.0219,
+      "y": 1.0228,
       "h24": 0.31,
       "quadrant": "관망",
       "label": "10위 PEPE +0.3%"
@@ -326,14 +326,9 @@
     "unit": "cohort_strength = Top10 평균 CLM (코호트 강도) / alpha = Top10 24h 평균 − BTC 24h (contemporaneous 동시점 상대강도, 포워드 수익 아님)",
     "series": [
       {
-        "date": "2025-12-31",
-        "cohort_strength": 1.4165,
-        "alpha": -0.0067
-      },
-      {
         "date": "2026-01-01",
         "cohort_strength": 1.4181,
-        "alpha": -0.0038
+        "alpha": 0.0
       },
       {
         "date": "2026-01-02",
@@ -362,8 +357,8 @@
       },
       {
         "date": "2026-01-07",
-        "cohort_strength": 1.5066,
-        "alpha": -0.0024
+        "cohort_strength": 1.4393,
+        "alpha": -0.0067
       },
       {
         "date": "2026-01-08",
@@ -2147,7 +2142,7 @@
       },
       {
         "date": "2026-12-30",
-        "cohort_strength": 1.6086,
+        "cohort_strength": 1.6062,
         "alpha": 0.007
       }
     ],
